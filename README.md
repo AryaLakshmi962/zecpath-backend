@@ -79,6 +79,11 @@ The dev server uses `zecpath_backend.settings.dev` by default (configured in
 `zecpath_backend.settings.prod`, which refuses to start without
 `DJANGO_ALLOWED_HOSTS` set.
 
+```bash
+# Run the test suite
+python manage.py test
+```
+
 ## Environment variables
 
 See `.env.example` for the full list. At minimum you need:

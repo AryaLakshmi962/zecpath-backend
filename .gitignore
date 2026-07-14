@@ -1,0 +1,45 @@
+# Environments & secrets
+.env
+*.env.local
+venv/
+env/
+zecpath_env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.Python
+build/
+dist/
+
+# Django
+*.sqlite3
+*.log
+media/
+staticfiles/
+/static_root/
+local_settings.py
+
+# Migrations are kept in version control for this project;
+# uncomment the next two lines only if your team regenerates them per-branch.
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# Test & coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Postman / secrets export
+*.postman_environment.json
